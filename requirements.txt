@@ -1,0 +1,12 @@
+# YouTube Video Downloader Requirements
+# Python 3.10+
+
+# Video download library (for educational/legal use only)
+yt-dlp>=2023.12.30
+
+# GUI framework
+PyQt5>=5.15.0
+
+# Additional utilities
+requests>=2.31.0
+
